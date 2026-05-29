@@ -42,9 +42,26 @@ src/
 
 ---
 
-## 🎯 Objetivo
+# 📦 Sistema de Controle de Estoque
 
-Projeto desenvolvido para praticar Java, Programação Orientada a Objetos, Interface Gráfica e Persistência de Dados.
+## 📸 Sistema em Funcionamento
+
+![Tela Principal](sistema-principal.png)
+
+## 🚀 Funcionalidades
+
+✅ Cadastro de produtos
+✅ Busca de produtos
+✅ Exclusão de produtos
+✅ Alteração de quantidade
+✅ Persistência em arquivo TXT
+
+## 🛠 Tecnologias
+
+☕ Java
+🖥 Java Swing
+📂 Manipulação de Arquivos
+🔀 Git e GitHub
 
 ---
 
